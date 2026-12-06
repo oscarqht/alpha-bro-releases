@@ -1,0 +1,14 @@
+{
+  "version": "0.565.0",
+  "notes": "Alpha Bro v0.565.0",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/oscarqht/alpha-bro-releases/releases/download/v0.565.0/Alpha_Bro_0.565.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVDZNV3JHeEEvK1lVUTFrL3J5N1dGcW9uejQ4dUxmT29RdlJDek9pcGRSeWFEb0ZnMzlOeGxNN3QwZldubjMzZjBtMDNZMHVTRDVGakpkREpwUjhvbWFSRStxSnFTendBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY2Mzg4CWZpbGU6QWxwaGEgQnJvXzAuNTY1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTY1LjAKSEtNdzhkQmJEb0hBUW5SYjJUZU5UUzlIaDM4WldBdTFhanhMM2xOM2FBeXpaUnE4Z3BaMVI5Ty9JUzdpbk9TeEh4b0NManpoOVRCZjZGZERwL01tRFE9PQo="
+    },
+    "windows-x86_64-nsis": {
+      "url": "https://github.com/oscarqht/alpha-bro-releases/releases/download/v0.565.0/Alpha_Bro_0.565.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVDZNV3JHeEEvK1lVUTFrL3J5N1dGcW9uejQ4dUxmT29RdlJDek9pcGRSeWFEb0ZnMzlOeGxNN3QwZldubjMzZjBtMDNZMHVTRDVGakpkREpwUjhvbWFSRStxSnFTendBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY2Mzg4CWZpbGU6QWxwaGEgQnJvXzAuNTY1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTY1LjAKSEtNdzhkQmJEb0hBUW5SYjJUZU5UUzlIaDM4WldBdTFhanhMM2xOM2FBeXpaUnE4Z3BaMVI5Ty9JUzdpbk9TeEh4b0NManpoOVRCZjZGZERwL01tRFE9PQo="
+    }
+  }
+}
