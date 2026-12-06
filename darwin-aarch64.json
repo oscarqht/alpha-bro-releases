@@ -1,0 +1,14 @@
+{
+  "version": "0.562.0",
+  "notes": "Alpha Bro v0.562.0",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/oscarqht/alpha-bro-releases/releases/download/v0.562.0/Alpha_Bro_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVDZNV3JHeEEvK1dvenVOMHVSR1V3NlYrNVR0MWpXeFJzb3o4ejYrKzJzcnFCNlNlMmltRGQ2eFY3YkJ4dXVaMzBvTldoUitlU1VJMmtDbzhvdnZ0K0grMUhlS2RhU3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTYxNTUxCWZpbGU6QWxwaGEgQnJvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjU2Mi4wCnk5a1lqTFRWVVJvbW52LzFCK09DU0FqWnMxYmY0RzFRamtCWlRRcHFURDJUYnl2UFNwOHpNa2hRNEFGSWY5Y3lzNzRaenlsaHM0NG1OM1B0UjBXeURRPT0K"
+    },
+    "darwin-aarch64-app": {
+      "url": "https://github.com/oscarqht/alpha-bro-releases/releases/download/v0.562.0/Alpha_Bro_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVDZNV3JHeEEvK1dvenVOMHVSR1V3NlYrNVR0MWpXeFJzb3o4ejYrKzJzcnFCNlNlMmltRGQ2eFY3YkJ4dXVaMzBvTldoUitlU1VJMmtDbzhvdnZ0K0grMUhlS2RhU3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTYxNTUxCWZpbGU6QWxwaGEgQnJvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjU2Mi4wCnk5a1lqTFRWVVJvbW52LzFCK09DU0FqWnMxYmY0RzFRamtCWlRRcHFURDJUYnl2UFNwOHpNa2hRNEFGSWY5Y3lzNzRaenlsaHM0NG1OM1B0UjBXeURRPT0K"
+    }
+  }
+}
