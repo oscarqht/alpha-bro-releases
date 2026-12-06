@@ -1,14 +1,14 @@
 {
-  "version": "0.563.0",
-  "notes": "Alpha Bro v0.563.0",
+  "version": "0.564.0",
+  "notes": "Alpha Bro v0.564.0",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/oscarqht/alpha-bro-releases/releases/download/v0.563.0/Alpha_Bro_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVDZNV3JHeEEvK1YweitXcXVRNGZwNWlOSVF2RUJ2T3RWV3VCZGNyNGNJeTE0WUFZZmZvV21SQTVkZmxpbzY1TDk4SXoxT3B0NW1qZkRpdlF6MFZCeGZqWDZ1UysrUEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY0NjA2CWZpbGU6QWxwaGEgQnJvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjU2My4wCjZCdFQ2L0ZVT25EVkhTV1kzMG1BdzNKd1NaZjBpeTZhUmZBT2I2SS9XYUJSdjB2amtHZU5jZ2UxY3daTHNPeDVkOGlyZVBmSFNoOTZMckU3NUthYUJnPT0K"
+      "url": "https://github.com/oscarqht/alpha-bro-releases/releases/download/v0.564.0/Alpha_Bro_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVDZNV3JHeEEvK2M5WEl2U2lIRnV5RmhUNUYwelU2VHNhanU2c0R6cEJUSVNjK1ROSXM1SEVPWDFRMnd5cGQ0YlVnNFBRMkhYTWVWTCtoeFI2bGVVa01jZ05lNFd2Y2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY2MzU2CWZpbGU6QWxwaGEgQnJvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjU2NC4wCm5PV2tHUEgvSXZqd3FLT3FOSnRxMlVPczltdVBkUkZMR2luWjVsbU0zV3MxTXpmejlSa2xKSnVOODlXamxJQ29xUko3VTRZY1NmeW9NdVpONFhrRkFBPT0K"
     },
     "darwin-aarch64-app": {
-      "url": "https://github.com/oscarqht/alpha-bro-releases/releases/download/v0.563.0/Alpha_Bro_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVDZNV3JHeEEvK1YweitXcXVRNGZwNWlOSVF2RUJ2T3RWV3VCZGNyNGNJeTE0WUFZZmZvV21SQTVkZmxpbzY1TDk4SXoxT3B0NW1qZkRpdlF6MFZCeGZqWDZ1UysrUEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY0NjA2CWZpbGU6QWxwaGEgQnJvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjU2My4wCjZCdFQ2L0ZVT25EVkhTV1kzMG1BdzNKd1NaZjBpeTZhUmZBT2I2SS9XYUJSdjB2amtHZU5jZ2UxY3daTHNPeDVkOGlyZVBmSFNoOTZMckU3NUthYUJnPT0K"
+      "url": "https://github.com/oscarqht/alpha-bro-releases/releases/download/v0.564.0/Alpha_Bro_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVDZNV3JHeEEvK2M5WEl2U2lIRnV5RmhUNUYwelU2VHNhanU2c0R6cEJUSVNjK1ROSXM1SEVPWDFRMnd5cGQ0YlVnNFBRMkhYTWVWTCtoeFI2bGVVa01jZ05lNFd2Y2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY2MzU2CWZpbGU6QWxwaGEgQnJvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjU2NC4wCm5PV2tHUEgvSXZqd3FLT3FOSnRxMlVPczltdVBkUkZMR2luWjVsbU0zV3MxTXpmejlSa2xKSnVOODlXamxJQ29xUko3VTRZY1NmeW9NdVpONFhrRkFBPT0K"
     }
   }
 }
