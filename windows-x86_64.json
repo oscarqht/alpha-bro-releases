@@ -10,5 +10,15 @@
       "url": "https://github.com/oscarqht/alpha-bro-releases/releases/download/v0.565.0/Alpha_Bro_0.565.0_x64-setup.exe",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVDZNV3JHeEEvK1lVUTFrL3J5N1dGcW9uejQ4dUxmT29RdlJDek9pcGRSeWFEb0ZnMzlOeGxNN3QwZldubjMzZjBtMDNZMHVTRDVGakpkREpwUjhvbWFSRStxSnFTendBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY2Mzg4CWZpbGU6QWxwaGEgQnJvXzAuNTY1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTY1LjAKSEtNdzhkQmJEb0hBUW5SYjJUZU5UUzlIaDM4WldBdTFhanhMM2xOM2FBeXpaUnE4Z3BaMVI5Ty9JUzdpbk9TeEh4b0NManpoOVRCZjZGZERwL01tRFE9PQo="
     }
+  },
+  "release_notes": {
+    "0.569.0": "Alpha Bro v0.569.0",
+    "0.568.0": "Alpha Bro v0.568.0",
+    "0.567.0": "Alpha Bro v0.567.0",
+    "0.566.0": "Alpha Bro v0.566.0",
+    "0.565.0": "Alpha Bro v0.565.0",
+    "0.564.0": "Alpha Bro v0.564.0",
+    "0.563.0": "Alpha Bro v0.563.0",
+    "0.562.0": "Alpha Bro v0.562.0"
   }
 }
