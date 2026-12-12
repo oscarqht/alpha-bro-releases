@@ -1,17 +1,18 @@
 {
-  "version": "0.615.0",
-  "notes": "Alpha Bro v0.615.0",
+  "version": "0.619.0",
+  "notes": "Alpha Bro v0.619.0",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/oscarqht/alpha-bro-releases/releases/download/v0.615.0/Alpha_Bro_0.615.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVDZNV3JHeEEvK1gvcHI2SHJuNGk5Ny9vQitIT2N6TkZHcXpLSUMzcHpib2luZTJ4czRlRUNkVkxoaUhacnM1ZG8vRXUvOUZMWWFVRkluK2pHdFBISUx5RFBhSzFkY0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk4MzM4CWZpbGU6QWxwaGEgQnJvXzAuNjE1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjE1LjAKN0p0T1pNenpiZTlLUUxzSlMwKzdjSVVnUjdOZXZ4RXkwMm0rdnJSZ1lxVXRzN1pkc2VhUHFSWkpzbUtacWlnZDZaaHMyMytxNnp4NENEU3FhRGFrQ2c9PQo="
+      "url": "https://github.com/oscarqht/alpha-bro-releases/releases/download/v0.619.0/Alpha_Bro_0.619.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVDZNV3JHeEEvK1NMcFh5WldmMEUvdkJnYlpCOEJZeldUYWN3T0R0aWMxU0QvVVpoTGc4b2JSMGpZVUN6N2RNSjNrTGpqMm5rYmE5RXd3WVY4OEx2N2JPZkFpRmQrYWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDg0NzM4CWZpbGU6QWxwaGEgQnJvXzAuNjE5LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjE5LjAKUXZveGJWUU9UcVkwb3l2TWp2VTZsSjZwczg3R29ON0N3aGNrZDVSRHZhdER6eS9Rc25qc1lERDhJOUpZdUFNSUtweWZHam5pQVdmRHRzREdMVzZoRGc9PQo="
     },
     "windows-x86_64-nsis": {
-      "url": "https://github.com/oscarqht/alpha-bro-releases/releases/download/v0.615.0/Alpha_Bro_0.615.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVDZNV3JHeEEvK1gvcHI2SHJuNGk5Ny9vQitIT2N6TkZHcXpLSUMzcHpib2luZTJ4czRlRUNkVkxoaUhacnM1ZG8vRXUvOUZMWWFVRkluK2pHdFBISUx5RFBhSzFkY0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk4MzM4CWZpbGU6QWxwaGEgQnJvXzAuNjE1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjE1LjAKN0p0T1pNenpiZTlLUUxzSlMwKzdjSVVnUjdOZXZ4RXkwMm0rdnJSZ1lxVXRzN1pkc2VhUHFSWkpzbUtacWlnZDZaaHMyMytxNnp4NENEU3FhRGFrQ2c9PQo="
+      "url": "https://github.com/oscarqht/alpha-bro-releases/releases/download/v0.619.0/Alpha_Bro_0.619.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVDZNV3JHeEEvK1NMcFh5WldmMEUvdkJnYlpCOEJZeldUYWN3T0R0aWMxU0QvVVpoTGc4b2JSMGpZVUN6N2RNSjNrTGpqMm5rYmE5RXd3WVY4OEx2N2JPZkFpRmQrYWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDg0NzM4CWZpbGU6QWxwaGEgQnJvXzAuNjE5LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNjE5LjAKUXZveGJWUU9UcVkwb3l2TWp2VTZsSjZwczg3R29ON0N3aGNrZDVSRHZhdER6eS9Rc25qc1lERDhJOUpZdUFNSUtweWZHam5pQVdmRHRzREdMVzZoRGc9PQo="
     }
   },
   "release_notes": {
+    "0.619.0": "Alpha Bro v0.619.0",
     "0.618.0": "Alpha Bro v0.618.0",
     "0.617.0": "Alpha Bro v0.617.0",
     "0.616.0": "Alpha Bro v0.616.0",
