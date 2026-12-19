@@ -1,18 +1,19 @@
 {
-  "version": "0.691.0",
-  "notes": "Alpha Bro v0.691.0",
+  "version": "0.692.0",
+  "notes": "Alpha Bro v0.692.0",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/oscarqht/alpha-bro-releases/releases/download/v0.691.0/Alpha_Bro_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVDZNV3JHeEEvK2JIOEVqamNmQnFLU3krOGZWZXBlMVhMMm9nU3lIdDJUUmdGa2o3UmpUU1dEOGtsUjZDTEUvN1p1YW5adWZHOWFRYVFTTFRrVERVWW1JL0EzNDA5WncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA4NTI2CWZpbGU6QWxwaGEgQnJvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjY5MS4wCmlzU2g1MWx4aFNzSlFZUFBsYzhPV0NpSlpUTjlOWmtiS2ZqMWZiU05jMGttOXROOE9pOFMzL21jaDZxQzlnRHI1NktzQUJpTHd0cGJqYXpDRWVMN0FRPT0K"
+      "url": "https://github.com/oscarqht/alpha-bro-releases/releases/download/v0.692.0/Alpha_Bro_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVDZNV3JHeEEvK2JQcmFUZGVHZDd3WjBYNzdMLzZsM2JmUzdLOFB1RUxNNEtYQnVjVE1hVC9XYkUxaUpBN05hNW1uUGU3NTRVdHRwd1JXdmxQdEVEUVpPa1FTTldMNXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjgyMTcwCWZpbGU6QWxwaGEgQnJvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjY5Mi4wCkZWTFVvb1VwTVRkendVS01iZ1F5QXVVSGlFTkJ1dTJ0dGtjVTVaMFhhSk1rV3NFOWRMeHR2ck1JcWhER2VQVmFMNEJ2RUg1Q244VXZGaFdwN0FEVUJ3PT0K"
     },
     "darwin-aarch64-app": {
-      "url": "https://github.com/oscarqht/alpha-bro-releases/releases/download/v0.691.0/Alpha_Bro_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVDZNV3JHeEEvK2JIOEVqamNmQnFLU3krOGZWZXBlMVhMMm9nU3lIdDJUUmdGa2o3UmpUU1dEOGtsUjZDTEUvN1p1YW5adWZHOWFRYVFTTFRrVERVWW1JL0EzNDA5WncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA4NTI2CWZpbGU6QWxwaGEgQnJvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjY5MS4wCmlzU2g1MWx4aFNzSlFZUFBsYzhPV0NpSlpUTjlOWmtiS2ZqMWZiU05jMGttOXROOE9pOFMzL21jaDZxQzlnRHI1NktzQUJpTHd0cGJqYXpDRWVMN0FRPT0K"
+      "url": "https://github.com/oscarqht/alpha-bro-releases/releases/download/v0.692.0/Alpha_Bro_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVDZNV3JHeEEvK2JQcmFUZGVHZDd3WjBYNzdMLzZsM2JmUzdLOFB1RUxNNEtYQnVjVE1hVC9XYkUxaUpBN05hNW1uUGU3NTRVdHRwd1JXdmxQdEVEUVpPa1FTTldMNXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjgyMTcwCWZpbGU6QWxwaGEgQnJvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjY5Mi4wCkZWTFVvb1VwTVRkendVS01iZ1F5QXVVSGlFTkJ1dTJ0dGtjVTVaMFhhSk1rV3NFOWRMeHR2ck1JcWhER2VQVmFMNEJ2RUg1Q244VXZGaFdwN0FEVUJ3PT0K"
     }
   },
-  "release_order": "2026-12-17T11:47:35.000Z",
+  "release_order": "2026-12-19T12:00:12.000Z",
   "release_notes": {
+    "0.692.0": "Alpha Bro v0.692.0",
     "0.691.0": "Alpha Bro v0.691.0",
     "0.690.0": "Alpha Bro v0.690.0",
     "0.688.0": "Alpha Bro v0.688.0",
